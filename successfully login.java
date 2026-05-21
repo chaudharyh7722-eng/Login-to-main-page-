@@ -10,7 +10,7 @@ import java.time.Duration;
 
 public class logintest
 {
-    WebDriver driver;System@1236665651651619+14498798277498927984987984984949849800000000000000000000000000000000000000000000000000System@1236665651651619+14498798277498927984987984984949849800000000000000000000000000000000000000000000000000
+    WebDriver driver;
     LoginPage login;
     WebDriverWait wait;
 
@@ -52,7 +52,7 @@ public class logintest
 
         System.out.println("Email Error: " + email_error);
         System.out.println("Password Error: " + password_error);
-        System.out.println("Current URL: " + driver.getCurrentUrl());System@1236665651651619+14498798277498927984987984984949849800000000000000000000000000000000000000000000000000
+        System.out.println("Current URL: " + driver.getCurrentUrl());
 
 
         // ✅ POSITIVE LOGIN CASE
